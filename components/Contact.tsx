@@ -18,17 +18,14 @@ type Field = "name" | "email" | "phone" | "interest" | "message";
 type Values = Record<Field, string>;
 type Errors = Partial<Record<Field, string>>;
 
-// Both management options are real inquiries and stay: Dayna takes on no new
-// management clients (only her own Kepuhi condo) and refers both vacation and
-// long-term enquirers to a trusted island manager rather than turning them away. "Vacation stay" was added
-// 2026-08-21 so someone wanting to BOOK her Kepuhi condo is not forced to
-// pick a management option that means the opposite.
+// The two management options were removed 2026-11-28 on Tanner's word: Dayna takes on no new
+// management clients (only her own Kepuhi condo), so the form no longer offers
+// management. Anyone who still asks can use "General inquiry". "Vacation stay" was added
+// 2026-08-21 so someone wanting to BOOK her Kepuhi condo has a choice that fits.
 const INTERESTS = [
   "Buying a property",
   "Selling a property",
   "Vacation stay",
-  "Vacation rental management",
-  "Long-term management",
   "General inquiry",
 ];
 
