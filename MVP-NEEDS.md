@@ -66,3 +66,7 @@ Round 2026-09-02: Dayna's email "New listing. Hotel Molokai is pending." plus Ta
   both gone from RAM's active feed on 2026-11-06 and their RAM pages load no detail. Still on the
   site as For Sale. Ask Dayna: pending (add uid `5981989131fba9175b7ec3f777625701` /
   `525ae45ad7bf6a2715b3998a32ab8f38` to `PENDING`), sold (to `lib/sold.ts`), or withdrawn (drop)?
+
+## 2026-12-03: Molokai Shores page (/molokai-shores)
+
+- [ ] Dayna said yes to the page. Still open: anything about Molokai Shores she always tells buyers (not answered, nothing added). Hotel (H-1) zoning and rentals are left off the page until she says.

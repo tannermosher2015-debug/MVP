@@ -11,11 +11,13 @@ import PhotoHero from "@/components/PhotoHero";
 import ListingsBrowser from "@/components/ListingsBrowser";
 import LandingLinks from "@/components/LandingLinks";
 import MarketSnapshot from "@/components/MarketSnapshot";
+import MapFigure from "@/components/MapFigure";
 import { Reveal } from "@/components/motion";
 import { getListings } from "@/lib/listings";
 import { LANDING_PAGES, getLandingPage } from "@/lib/landing";
 import { SITE } from "@/lib/site";
 import { pageOpenGraph } from "@/lib/og";
+import { complexes } from "@/lib/maps";
 
 // Only the configured landing slugs render; any other top-level path 404s.
 export const dynamicParams = false;
@@ -50,6 +52,7 @@ export default async function LandingPage({
   if (!page) notFound();
 
   const listings = (await getListings()).filter(page.match);
+  const maps = complexes.find((c) => c.name === page.complex?.name);
 
   const breadcrumb = {
     "@context": "https://schema.org",
@@ -100,7 +103,7 @@ export default async function LandingPage({
               emptyState={
                 <div className="mt-10 rounded-2xl border border-ink/10 bg-cream/60 px-6 py-16 text-center">
                   <p className="text-lg text-cocoa">
-                    No {page.eyebrow.toLowerCase()} are listed right now. New listings reach the
+                    No {page.complex ? `${page.complex.name} condos` : page.eyebrow.toLowerCase()} are listed right now. New listings reach the
                     market often, so check back soon or reach out and we will watch for you.
                   </p>
                   <Link
@@ -114,6 +117,39 @@ export default async function LandingPage({
             />
           </div>
         </section>
+
+        {page.complex && maps?.aerial && maps.floorplan && (
+          <section className="border-t border-ink/10 bg-ivory py-14 sm:py-16" aria-labelledby="complex-heading">
+            <div className="mx-auto max-w-3xl space-y-4 px-5 text-lg leading-relaxed text-cocoa sm:px-8">
+              <h2 id="complex-heading" className="font-display text-display-sm text-ink">
+                About {page.complex.name}
+              </h2>
+              {page.complex.about.map((text) => (
+                <p key={text}>{text}</p>
+              ))}
+              <p>
+                Comparing complexes? Read{" "}
+                <Link
+                  href="/blog/molokai-condo-communities"
+                  className="text-bronze-deep underline decoration-bronze underline-offset-4 hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-bronze-deep"
+                >
+                  Molokaʻi&apos;s Condo Communities
+                </Link>
+                .
+              </p>
+            </div>
+            <div className="mx-auto mt-12 max-w-7xl px-5 sm:px-8">
+              <h2 className="font-display text-display-sm text-ink">Site map, aerial view and floor plans</h2>
+              <div className="mt-8 grid gap-7 lg:grid-cols-2">
+                <MapFigure img={maps.map} label="Site map" of={maps.name} />
+                <div className="space-y-7">
+                  <MapFigure img={maps.aerial} label="Aerial view" of={maps.name} />
+                  <MapFigure img={maps.floorplan} label="Floor plans" of={maps.name} />
+                </div>
+              </div>
+            </div>
+          </section>
+        )}
 
         {page.snapshot && (
           <MarketSnapshot

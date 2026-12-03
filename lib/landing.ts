@@ -11,7 +11,7 @@
  *  pulled live through getListings() and filtered by `match`.
  * ============================================================================
  */
-import { type Listing } from "@/lib/listings";
+import { categoryFor, type Listing } from "@/lib/listings";
 import type { SoldType } from "@/lib/sold";
 
 /** Opt-in block of computed facts under the grid (see components/MarketSnapshot.tsx). */
@@ -38,6 +38,8 @@ export interface LandingPage {
   /** Predicate over a live listing. */
   match: (l: Listing) => boolean;
   snapshot?: LandingSnapshot;
+  /** Condo complex page: `name` matches an entry in lib/maps.ts. */
+  complex?: { name: string; about: string[] };
 }
 
 export const LANDING_PAGES: LandingPage[] = [
@@ -125,6 +127,28 @@ export const LANDING_PAGES: LandingPage[] = [
     heroAlt:
       "Golden-sand West End beach on Molokaʻi at the foot of open ranch land",
     match: (l) => l.city.toLowerCase() === "maunaloa",
+  },
+  {
+    slug: "molokai-shores",
+    title: "Molokai Shores Condos for Sale",
+    metaDescription:
+      "Condos for sale at Molokai Shores, oceanfront near Kaunakakai. See current units, the site map, aerial view and floor plans, with broker Dayna E. Harris.",
+    eyebrow: "Condos for sale",
+    h1: "Molokai Shores Condos for Sale",
+    intro:
+      "Oceanfront condominiums just outside Kaunakakai, with the store, the wharf and the restaurants close by. Units listed with Dayna's team appear below.",
+    hero: "/images/molokai-shores.jpg",
+    heroAlt:
+      "View from a Molokai Shores lanai over the lawn, pool area and palms to the ocean",
+    match: (l) => categoryFor(l) === "Molokai Shores",
+    complex: {
+      name: "Molokai Shores",
+      about: [
+        "Molokai Shores is an oceanfront condominium community at 1000 Kamehameha V Highway, on the calm south-shore water inside the reef. It was built in 1977. The setting is green and low-rise, with lawn running down toward the shoreline.",
+        "Amenities include a swimming pool, a putting green, shuffleboard, gas and charcoal barbecues, picnic tables, community laundry and parking.",
+        "Units here are sold both fee simple and leasehold, and monthly fees differ, so check both on any unit you like. Dayna can walk you through the difference.",
+      ],
+    },
   },
 ];
 

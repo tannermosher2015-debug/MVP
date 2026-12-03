@@ -809,6 +809,12 @@ const POSTS_RAW: Post[] = [
         kind: "p",
         text: "Oceanfront condominiums steps from Kaunakakai, on the calm south-shore water inside the reef. This is the one to look at if you want town within reach: the store, the wharf and the restaurants are all close. The setting is green and low-rise, with lawn running down toward the shoreline.",
       },
+      {
+        kind: "link",
+        text: "See the units listed at this complex:",
+        label: "Molokai Shores condos for sale",
+        href: "/molokai-shores",
+      },
       { kind: "h2", text: "Wavecrest" },
       {
         kind: "p",
