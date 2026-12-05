@@ -30,6 +30,9 @@ export default function ListingDetails({ detail }: { detail: ListingDetail }) {
         {detail.description && (
           <div className="mb-9 break-inside-avoid">
             <h2 className="font-display text-2xl text-ink">About this property</h2>
+            {detail.intro && (
+              <p className="mt-4 text-lg leading-relaxed text-ink">{detail.intro}</p>
+            )}
             <p className="mt-4 text-base leading-relaxed text-cocoa">
               {detail.description}
             </p>

@@ -430,7 +430,20 @@ export interface ListingDetail {
   mlsNumber: string;
   description: string;
   groups: DetailGroup[];
+  /** Dayna's own words above the MLS remarks, from LISTING_INTROS. */
+  intro?: string;
 }
+
+/**
+ * Intros in Dayna's own words, shown above the MLS description, keyed by listing id.
+ * Why: the MLS remarks are the same text Zillow and Realtor.com syndicate, and Google
+ * read 2160 Kamehameha (crawled 2026-07-05) and left it out of the index. Applied on
+ * read for the same reason as DETAIL_CORRECTIONS. Dayna approved this text 2026-12-04.
+ */
+const LISTING_INTROS: Record<string, string> = {
+  c327bb93f6a00daba183df8c503587b1:
+    "Looking for room to spread out on Molokaʻi's south shore? This one has it. A 5-bedroom oceanfront home, a separate one-bedroom ohana cottage, and a second lot next door with its own water meter, all a short walk from One Aliʻi Beach Park. It works for a big family, for guests who want their own space, or for someone who wants to build later.",
+};
 
 /**
  * Corrections to individual fields RAM publishes, keyed by listing id then by the
@@ -472,7 +485,7 @@ export function getListingDetail(id: string): ListingDetail | null {
         ),
       }))
     : d.groups;
-  return { mlsNumber: d.mlsNumber, description: d.description, groups };
+  return { mlsNumber: d.mlsNumber, description: d.description, groups, intro: LISTING_INTROS[id] };
 }
 
 /* --------------------------------------------------------------------------
