@@ -63,7 +63,7 @@ export default function ListingCard({ listing }: { listing: Listing }) {
                 </span>
               )}
             </>
-          ) : (
+          ) : listing.type === "Land" && (
             <span className="flex items-center gap-1.5">
               <Trees className="h-4 w-4 text-bronze" strokeWidth={1.5} aria-hidden />
               {listing.acres ? (

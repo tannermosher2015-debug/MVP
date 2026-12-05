@@ -1246,5 +1246,33 @@
     "area": "Molokai Shores",
     "lat": 21.0768,
     "lng": -157.02190000000002
+  },
+  {
+    "id": "b30aa157a06901e951424845ff5f87b2",
+    "slug": "67-ala-malama-ave-kaunakakai-b30aa1",
+    "title": "67 Ala Malama Ave",
+    "address": "67 Ala Malama Ave",
+    "city": "Kaunakakai",
+    "region": "HI",
+    "postal": "96748",
+    "price": 600000,
+    "beds": 0,
+    "baths": 0,
+    "sqft": 1628,
+    "type": "Commercial",
+    "status": "For Sale",
+    "image": "/images/listings/b30aa157a06901e951424845ff5f87b2/00.jpg",
+    "photos": [
+      "/images/listings/b30aa157a06901e951424845ff5f87b2/00.jpg",
+      "/images/listings/b30aa157a06901e951424845ff5f87b2/01.jpg",
+      "/images/listings/b30aa157a06901e951424845ff5f87b2/02.jpg",
+      "/images/listings/b30aa157a06901e951424845ff5f87b2/03.jpg"
+    ],
+    "imageAlt": "67 Ala Malama Ave, Kaunakakai, Molokaʻi",
+    "description": "",
+    "ramUrl": "https://www.ramaui.com/property/67-Ala-Malama-Ave-Kaunakakai-HI-96748/422-b30aa157a06901e951424845ff5f87b2",
+    "area": "Kaunakakai",
+    "lat": 21.0993,
+    "lng": -157.0359
   }
 ]

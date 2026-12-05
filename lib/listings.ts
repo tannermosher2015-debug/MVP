@@ -235,12 +235,13 @@ export const CONDO_COMPLEX_CATEGORIES = [
 ] as const;
 
 /** All filter categories in tab order: the complexes, then the simplified buckets. */
-export const LISTING_CATEGORIES: string[] = [...CONDO_COMPLEX_CATEGORIES, "Homes", "Vacant Land"];
+export const LISTING_CATEGORIES: string[] = [...CONDO_COMPLEX_CATEGORIES, "Homes", "Vacant Land", "Commercial"];
 
 /** Bucket a listing: its condo complex if it belongs to one, else Homes/Land by type. */
 export function categoryFor(l: Listing): string {
   // Land parcels are never a condo complex, even when the nearest area is one.
   if (l.type === "Land") return "Vacant Land";
+  if (l.type === "Commercial") return "Commercial";
   const t = `${l.title} ${l.address}`.toLowerCase();
   // Hotel Molokai units are addressed at 1300 Kamehameha V Hwy.
   if (/hotel\s*moloka|1300\s*kam/.test(t)) return "Hotel Molokai";

@@ -5017,5 +5017,118 @@
         ]
       }
     ]
+  },
+  "b30aa157a06901e951424845ff5f87b2": {
+    "mlsNumber": "411727",
+    "description": "The heart of Molokai's Downtown. Big Daddy's Commercial building for sale. This property is located on the main street in the heart of Molokai. Building has a lot of potential to create 2 separate spaces. Restaurant on one side, a store in the other side, certified kitchen in back with storage, along with an upstairs office space Right now property is being rented to a take out eatery establishment on Island open Monday to Friday. Building is 1628 s/f per tax records.",
+    "groups": [
+      {
+        "title": "Interior Details",
+        "fields": [
+          [
+            "Stories",
+            "2"
+          ]
+        ]
+      },
+      {
+        "title": "Utilities",
+        "fields": [
+          [
+            "Sewer",
+            "Sewer County"
+          ]
+        ]
+      },
+      {
+        "title": "Exterior Details",
+        "fields": [
+          [
+            "Lot Size Acres",
+            "0.0667"
+          ],
+          [
+            "Lot Size Area",
+            "0.0667"
+          ],
+          [
+            "Lot Size Square Feet",
+            "2905"
+          ],
+          [
+            "Parking Features",
+            "On Street"
+          ],
+          [
+            "Roof",
+            "Aluminum/Steel"
+          ],
+          [
+            "Waterfront",
+            "No"
+          ],
+          [
+            "Waterfront Features",
+            "None"
+          ]
+        ]
+      },
+      {
+        "title": "Community Information",
+        "fields": [
+          [
+            "Area",
+            "Molokai"
+          ],
+          [
+            "Parcel Number",
+            "2530021250000"
+          ]
+        ]
+      },
+      {
+        "title": "Other Property Information",
+        "fields": [
+          [
+            "Building Features",
+            "Loading Area,Private Restrooms"
+          ],
+          [
+            "Property Sub Type",
+            "Commercial-For Sale"
+          ]
+        ]
+      },
+      {
+        "title": "Listing Office",
+        "fields": [
+          [
+            "Co List Office Name",
+            "Molokai Vacation Properties"
+          ],
+          [
+            "List Office Name",
+            "Molokai Vacation Properties"
+          ],
+          [
+            "List Office Phone Number",
+            "Cell: 808-658-1717"
+          ]
+        ]
+      },
+      {
+        "title": "Listing Agent",
+        "fields": [
+          [
+            "Co List Agent Name",
+            "John Warring RB-23397"
+          ],
+          [
+            "List Agent Name",
+            "Dayna E Harris RB-20019"
+          ]
+        ]
+      }
+    ]
   }
 }

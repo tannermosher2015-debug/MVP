@@ -28,6 +28,10 @@ const OVERRIDES = {
   // 2026-11-10 (7b0cfc2), set in the generated file only. Delete this line once
   // RAM's feed reads $400,000.
   "8dc720e3c0d45ca170f6fec94767108e": { price: 400000 },
+  // 67 Ala Malama Ave (MLS 411727, Big Daddy's building): RAM's card has no beds,
+  // baths or sqft, so typeFor calls it Land. RAM's detail says Commercial-For Sale
+  // and Dayna's 2026-12-04 listing update says 1628 s/f per tax records.
+  b30aa157a06901e951424845ff5f87b2: { type: "Commercial", sqft: 1628 },
   // 15 Kawela Way (MLS 410492) carried a { baths: 1 } override from 2026-08-19
   // to 2026-09-02. RAM then rewrote the listing's own remarks to "2-bath" to
   // match its table, and Tanner chose to trust RAM, so the feed's 2 stands.
@@ -138,7 +142,7 @@ async function main() {
       const baths = ov.baths ?? (c.baths || d.baths || 0);
       const sqft = ov.sqft ?? (d.sqft || 0);
       const area = areaFor(c.address, c.city);
-      const type = typeFor({ beds, baths, sqft, address: c.address }, area);
+      const type = ov.type ?? typeFor({ beds, baths, sqft, address: c.address }, area);
       const [lat, lng] = coordsFor(area, c.uid);
       photoTotal += photos.length;
       listings.push({
