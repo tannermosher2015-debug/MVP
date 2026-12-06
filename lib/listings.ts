@@ -53,6 +53,7 @@ export interface Listing {
   ramUrl?: string;
   area: string; // Molokaʻi community / area label
   acres?: number; // land only: RAM's "Lot Size Acres", the number land buyers compare first
+  hoa?: { amount: number; per: string }; // association dues and how often, e.g. 1201 "Monthly"
   lat: number;
   lng: number;
 }
@@ -323,6 +324,40 @@ function withAcres(listings: Listing[]): Listing[] {
   });
 }
 
+/**
+ * HOA dues RAM's feed does not publish. Every condo carries "Association Fee
+ * Frequency: Monthly" with no amount, though Dayna enters it in the MLS. One
+ * line per amount she gives us, dated, keyed by listing id. A listing in
+ * neither this map nor the feed shows no HOA line.
+ */
+const HOA_FROM_BROKER: Record<string, Listing["hoa"]> = {
+  // 100 Lio Pl N-4 (Paniolo Hale): $1,201/month, Dayna's email to a buyer 2026-12-05.
+  a9160eaf36c55443372807dd53f9ff5b: { amount: 1201, per: "Monthly" },
+};
+
+/** HOA dues: Dayna's number first, else RAM's "Association Fee" plus its frequency. */
+function withHoa(listings: Listing[]): Listing[] {
+  return listings.map((l) => {
+    if (l.hoa) return l;
+    const fromBroker = HOA_FROM_BROKER[l.id];
+    if (fromBroker) return { ...l, hoa: fromBroker };
+    let amount = 0;
+    let per = "";
+    for (const g of getListingDetail(l.id)?.groups ?? [])
+      for (const [label, value] of g.fields) {
+        if (label === "Association Fee") amount = parseFloat(value.replace(/[$,]/g, ""));
+        if (label === "Association Fee Frequency") per = value;
+      }
+    return amount > 0 ? { ...l, hoa: { amount, per } } : l;
+  });
+}
+
+/** { 1201, "Monthly" } reads "$1,201/mo"; an unknown frequency shows the amount alone. */
+export function formatHoa(h: NonNullable<Listing["hoa"]>): string {
+  const per = ({ monthly: "/mo", quarterly: "/qtr", annually: "/yr", yearly: "/yr" } as Record<string, string>)[h.per.toLowerCase()] ?? "";
+  return `$${h.amount.toLocaleString("en-US")}${per}`;
+}
+
 /** 2.010009 reads "2.01", 2 reads "2", 0.180004 reads "0.18". */
 export function formatAcres(n: number): string {
   return n.toFixed(2).replace(/\.?0+$/, "");
@@ -358,7 +393,7 @@ function repairOkina(rows: Listing[]): Listing[] {
 
 /** Every listing in the source, active and pending alike. */
 export async function getAllListings(): Promise<Listing[]> {
-  return repairOkina(newestFirst(withAcres(withMlsNumbers(await resolveListings()))));
+  return repairOkina(newestFirst(withHoa(withAcres(withMlsNumbers(await resolveListings())))));
 }
 
 /** Listings on the market. Pending sales are excluded here and served by getPendingListings(). */

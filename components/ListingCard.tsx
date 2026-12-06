@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { BedDouble, Bath, Maximize, MapPin, Trees, ArrowUpRight } from "lucide-react";
-import { type Listing, formatPrice, formatBaths, formatAcres, typeLabel } from "@/lib/listings";
+import { type Listing, formatPrice, formatBaths, formatAcres, formatHoa, typeLabel } from "@/lib/listings";
 import ListingCardMedia from "@/components/ListingCardMedia";
 
 export default function ListingCard({ listing }: { listing: Listing }) {
@@ -41,7 +41,7 @@ export default function ListingCard({ listing }: { listing: Listing }) {
           {listing.city}, {listing.region}
         </p>
 
-        <div className="mt-5 flex items-center gap-5 border-t border-ink/8 pt-4 text-sm text-cocoa">
+        <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-ink/8 pt-4 text-sm text-cocoa">
           {hasBeds ? (
             <>
               <span className="flex items-center gap-1.5">
@@ -81,6 +81,12 @@ export default function ListingCard({ listing }: { listing: Listing }) {
               <Maximize className="h-4 w-4 text-bronze" strokeWidth={1.5} aria-hidden />
               <span className="nums">{listing.sqft.toLocaleString()}</span>
               <span className="text-taupe">sq ft</span>
+            </span>
+          )}
+          {listing.hoa && (
+            <span className="flex items-center gap-1.5">
+              <span className="text-taupe">HOA</span>
+              <span className="nums">{formatHoa(listing.hoa)}</span>
             </span>
           )}
         </div>

@@ -85,4 +85,20 @@ Noticed, not changed
 - "Redirect Notice": the link in Tanner's 12-04 email was itself a google.com/url wrapper, so her iPhone showed Google's notice. The live page loads (200, checked 12-05). No site change.
 
 Waiting on Dayna
-- [ ] Her 12-04 forward of a Zillow "A Kihei home for you" email (294 Kaiola Pl #A-102, a Coldwell Banker listing in Kihei) has no words from her. Ask what she wants, if anything.
+- [x] Her 12-04 forward of a Zillow "A Kihei home for you" email (294 Kaiola Pl #A-102, a Coldwell Banker listing in Kihei) has no words from her. ANSWERED 12-05 9:20 PM HST: "That condo I forwarded was the one that you were looking at." For Tanner, not the site. No change.
+
+## 2026-12-05: HOA line on listings (Dayna's email "It be great of you can add the HOA.", 12-05 9:21 PM HST)
+
+Held: Dayna, LIVE site. Batch: her reply to Tanner's "Your 100 Lio Pl listing is on your site". Checkpoint (Tanner's cards 12-05): build now with the amounts we have and ask her for the rest; stage and show before deploy.
+
+Done this round (requested, NOT pushed yet)
+- New "HOA" line on each listing card and in the facts row of each listing page (`lib/listings.ts` `withHoa` + `formatHoa`, `ListingCard.tsx`, `app/listings/[slug]/page.tsx`). Shows only when an amount is known; never guessed.
+- Source order: `HOA_FROM_BROKER` in `lib/listings.ts` (Dayna's number, survives a re-sync) first, else RAM's detail "Association Fee" plus "Association Fee Frequency".
+- 8 listings show it: 100 Lio Pl N-4 $1,201/mo (Dayna's 12-05 email to a buyer; she expects it to rise in January), and 7 lots/homes from RAM: 370 Onioni Dr, 0 Makanui Rd 241, 12 Kupaia Pl 41 ($800/qtr), 340 Onioni Dr 101, Uluanui Rd 126 ($799/qtr), 0 Waiokama Pl, 0 Uluanui Rd 147 ($752/qtr).
+
+Waiting on Dayna
+- [ ] HOA amounts for the 13 condos RAM sends with "Monthly" and no amount: 50 Kepuhi Pl 228, 202, 242, 107; 1000 Kam V Hwy 317B, A113, A205, 229C, 230C, 232C; 255 Kepuhi Pl 16B02/1182, 255 Kepuhi Pl 1280B/2222; 1300 Kam V Hwy 202. Each answer is one line in `HOA_FROM_BROKER`.
+- [ ] 100 Lio Pl: the new January HOA amount, when she has it.
+
+Noticed, not changed
+- Condo detail pages already print "Association Fee Frequency: Monthly" with no amount in the MLS details block (`ListingDetails.tsx`). Left alone; it goes away on its own only if RAM adds the amount.
