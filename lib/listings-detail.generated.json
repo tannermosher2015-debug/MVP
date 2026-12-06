@@ -5130,5 +5130,188 @@
         ]
       }
     ]
+  },
+  "3445505ae766e444bbcefa29dccf63ea": {
+    "slug": "50-kepuhi-pl-107-maunaloa-344550",
+    "mlsNumber": "411515",
+    "description": "Priced to sell, Ke Nani Kai 107 is a standout value on Molokai’s West End. This one-bedroom, one-bath condo features a spacious wraparound lanai, updated sliding doors and windows, tile flooring, and tiled kitchen countertops and backsplash. The primary bedroom is complemented by an updated bathroom, and a laundry closet has hookups for a stackable washer and dryer. A double-door storage closet on the lanai keeps surfboards, bicycles, and beach gear within easy reach. The in-ground pool, hot tub, BBQ areas, and tennis and pickleball courts are just a short stroll from your door. Ke Nani Kai also offers a covered poolside gathering area, front desk, and parking. Kepuhi Beach is about a 10-minute walk away. Spend the day in the surf, explore nearby West End trails, or come home and unwind on your lanai. Monthly HOA dues of $952.76 include internet, cable TV, water, trash service, exterior maintenance, and management. With its updates, generous outdoor space, and resort-style amenities, Ke Nani Kai 107 offers a lot for the price.",
+    "groups": [
+      {
+        "title": "Interior Details",
+        "fields": [
+          [
+            "Appliances",
+            "Refrigerator"
+          ],
+          [
+            "Fireplace",
+            "No"
+          ],
+          [
+            "Flooring",
+            "Tile"
+          ]
+        ]
+      },
+      {
+        "title": "Utilities",
+        "fields": [
+          [
+            "Heating",
+            "No"
+          ],
+          [
+            "Utilities",
+            "Cable Connected"
+          ],
+          [
+            "Water Source",
+            "Private"
+          ]
+        ]
+      },
+      {
+        "title": "Exterior Details",
+        "fields": [
+          [
+            "Carport",
+            "No"
+          ],
+          [
+            "Exterior Features",
+            "Tennis Court(s),Barbecue"
+          ],
+          [
+            "Garage",
+            "No"
+          ],
+          [
+            "Lot Size Acres",
+            "14.97"
+          ],
+          [
+            "Lot Size Area",
+            "14.97"
+          ],
+          [
+            "Lot Size Square Feet",
+            "652093"
+          ],
+          [
+            "Patio And Porch Features",
+            "Covered Lanai/Deck"
+          ],
+          [
+            "Pool Features",
+            "In Ground"
+          ],
+          [
+            "Roof",
+            "Asphalt/Comp Shingle"
+          ],
+          [
+            "Spa Features",
+            "Spa/Hot Tub"
+          ],
+          [
+            "Waterfront",
+            "No"
+          ],
+          [
+            "Waterfront Features",
+            "None"
+          ]
+        ]
+      },
+      {
+        "title": "Community Information",
+        "fields": [
+          [
+            "Area",
+            "Molokai"
+          ],
+          [
+            "Parcel Number",
+            "2510030130025"
+          ],
+          [
+            "Pets Allowed",
+            "No"
+          ]
+        ]
+      },
+      {
+        "title": "School Details",
+        "fields": [
+          [
+            "Elementary School",
+            "Maunaloa Elementary"
+          ],
+          [
+            "High School",
+            "Molokai High"
+          ],
+          [
+            "Middle Or Junior School",
+            "Molokai Intermediate"
+          ]
+        ]
+      },
+      {
+        "title": "Other Property Information",
+        "fields": [
+          [
+            "Bathroom Total Count",
+            "Yes"
+          ],
+          [
+            "Building Name",
+            "Ke Nani Kai"
+          ],
+          [
+            "Home Warranty",
+            "No"
+          ],
+          [
+            "Property Sub Type",
+            "Condominium"
+          ],
+          [
+            "Year Built",
+            "1981"
+          ]
+        ]
+      },
+      {
+        "title": "Listing Office",
+        "fields": [
+          [
+            "Co List Office Name",
+            "Molokai Vacation Properties"
+          ],
+          [
+            "List Office Name",
+            "Molokai Vacation Properties"
+          ],
+          [
+            "List Office Phone Number",
+            "Cell: 808-658-1717"
+          ]
+        ]
+      },
+      {
+        "title": "Listing Agent",
+        "fields": [
+          [
+            "Co List Agent Name",
+            "John Warring RB-23397"
+          ],
+          [
+            "List Agent Name",
+            "Dayna E Harris RB-20019"
+          ]
+        ]
+      }
+    ]
   }
 }

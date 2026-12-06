@@ -70,3 +70,19 @@ Round 2026-09-02: Dayna's email "New listing. Hotel Molokai is pending." plus Ta
 ## 2026-12-03: Molokai Shores page (/molokai-shores)
 
 - [ ] Dayna said yes to the page. Still open: anything about Molokai Shores she always tells buyers (not answered, nothing added). Hotel (H-1) zoning and rentals are left off the page until she says.
+
+## 2026-12-05: price cut and 50 Kepuhi Pl 107 back (Dayna's email "Yes to both!!", 12-04 10:23 PM HST)
+
+Held: Dayna, LIVE site. Batch: her reply to Tanner's 12-04 email "Big Daddy's listing is on your site" (two MLS questions), plus her 12-05 "Redirect Notice" screenshot and a 12-04 Zillow forward with no words.
+
+Done this round
+- 0 Kamehameha V Hwy 22 (MLS 407575): $500,000 to $450,000 (requested). The RAM feed already reads $450,000, so no `OVERRIDES` entry is needed.
+- 50 Kepuhi Pl 107, Ke Nani Kai (MLS 411515, new uid `3445505ae766e444bbcefa29dccf63ea`): back on the site at $130,000, 1 bd / 1 ba / 681 sq ft, 20 photos, detail block scraped for this one listing only (requested).
+- Built as HEAD plus those two records, not a full re-sync.
+
+Noticed, not changed
+- The 12-05 feed also: re-lists 2452 Kamehameha V Hwy under a NEW uid `fd0b1efb5a7483b3cbe42fbd85104dac` (same $899,000; the site still serves the old uid `5981989...`), drops Off Mapulehu Fish Pond Ln 4 and 1000 Kam V Hwy 229C (both kept on Dayna's earlier word), and renames "255 Kepuhi Pl 1280B/2222" to "12B08/2222". None asked for. The photo folder `public/images/listings/fd0b1efb.../` is left untracked.
+- "Redirect Notice": the link in Tanner's 12-04 email was itself a google.com/url wrapper, so her iPhone showed Google's notice. The live page loads (200, checked 12-05). No site change.
+
+Waiting on Dayna
+- [ ] Her 12-04 forward of a Zillow "A Kihei home for you" email (294 Kaiola Pl #A-102, a Coldwell Banker listing in Kihei) has no words from her. Ask what she wants, if anything.
