@@ -331,8 +331,26 @@ function withAcres(listings: Listing[]): Listing[] {
  * neither this map nor the feed shows no HOA line.
  */
 const HOA_FROM_BROKER: Record<string, Listing["hoa"]> = {
-  // 100 Lio Pl N-4 (Paniolo Hale): $1,201/month, Dayna's email to a buyer 2026-12-05.
-  a9160eaf36c55443372807dd53f9ff5b: { amount: 1201, per: "Monthly" },
+  // Dayna's email to Tanner 2026-12-06, monthly, by complex and bedroom count.
+  // Paniolo Hale: 100 Lio Pl N-4 (was $1,201 from her 12-05 email to a buyer).
+  a9160eaf36c55443372807dd53f9ff5b: { amount: 1201.5, per: "Monthly" },
+  // Ke Nani Kai: 1 bedroom $952.76, 2 bedroom $1,155.88.
+  "3a2dc6637e366346b7e79b879f8bb5cb": { amount: 952.76, per: "Monthly" }, // 50 Kepuhi Pl 228, 1 bd
+  "3445505ae766e444bbcefa29dccf63ea": { amount: 952.76, per: "Monthly" }, // 50 Kepuhi Pl 107, 1 bd
+  "017d78e6c5843669bbccc96e56d3da89": { amount: 1155.88, per: "Monthly" }, // 50 Kepuhi Pl 202, 2 bd
+  "6ad47cceea211ff56620546b3114fec7": { amount: 1155.88, per: "Monthly" }, // 50 Kepuhi Pl 242, 2 bd
+  // Molokai Shores: 1 bedroom $1,040, 2 bedroom $1,411.66.
+  "8dc720e3c0d45ca170f6fec94767108e": { amount: 1411.66, per: "Monthly" }, // 317B, 2 bd
+  ef3d8be16e57f16293d42c9c56dda5a1: { amount: 1040, per: "Monthly" }, // A113, 1 bd
+  c635024d92a57609eb2d09e2ff958095: { amount: 1040, per: "Monthly" }, // A205, 1 bd
+  "525ae45ad7bf6a2715b3998a32ab8f38": { amount: 1040, per: "Monthly" }, // 229C, 1 bd
+  "155084d33c79303c13c505f882d9a9fd": { amount: 1040, per: "Monthly" }, // 230C, 1 bd
+  "40d15242598d8a0dec07890db2e9f60f": { amount: 1040, per: "Monthly" }, // 232C, 1 bd
+  // Kepuhi Beach Resort: $631.37 for both.
+  f24c6722f87043f218802effb0c6f437: { amount: 631.37, per: "Monthly" }, // 16B02/1182
+  "9b777b5248cc97a6fc675e8c6cf0722c": { amount: 631.37, per: "Monthly" }, // 1280B/2222
+  // Hotel Molokai: $1,291.
+  "1d6dcf4788b7282076e8ca6d4eee5030": { amount: 1291, per: "Monthly" }, // 1300 Kam V Hwy 202
 };
 
 /** HOA dues: Dayna's number first, else RAM's "Association Fee" plus its frequency. */
@@ -352,10 +370,11 @@ function withHoa(listings: Listing[]): Listing[] {
   });
 }
 
-/** { 1201, "Monthly" } reads "$1,201/mo"; an unknown frequency shows the amount alone. */
+/** { 1201, "Monthly" } reads "$1,201/mo", { 1201.5 } "$1,201.50/mo"; an unknown frequency shows the amount alone. */
 export function formatHoa(h: NonNullable<Listing["hoa"]>): string {
   const per = ({ monthly: "/mo", quarterly: "/qtr", annually: "/yr", yearly: "/yr" } as Record<string, string>)[h.per.toLowerCase()] ?? "";
-  return `$${h.amount.toLocaleString("en-US")}${per}`;
+  const cents = Number.isInteger(h.amount) ? 0 : 2;
+  return `$${h.amount.toLocaleString("en-US", { minimumFractionDigits: cents, maximumFractionDigits: cents })}${per}`;
 }
 
 /** 2.010009 reads "2.01", 2 reads "2", 0.180004 reads "0.18". */
