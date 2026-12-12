@@ -81,7 +81,7 @@ Done this round
 - Built as HEAD plus those two records, not a full re-sync.
 
 Noticed, not changed
-- The 12-05 feed also: re-lists 2452 Kamehameha V Hwy under a NEW uid `fd0b1efb5a7483b3cbe42fbd85104dac` (same $899,000; the site still serves the old uid `5981989...`), drops Off Mapulehu Fish Pond Ln 4 and 1000 Kam V Hwy 229C (both kept on Dayna's earlier word), and renames "255 Kepuhi Pl 1280B/2222" to "12B08/2222". None asked for. The photo folder `public/images/listings/fd0b1efb.../` is left untracked.
+- The 12-05 feed also: re-lists 2452 Kamehameha V Hwy under a NEW uid `fd0b1efb5a7483b3cbe42fbd85104dac` (same $899,000; the site still serves the old uid `5981989...`), drops Off Mapulehu Fish Pond Ln 4 and 1000 Kam V Hwy 229C (both kept on Dayna's earlier word), and renames "255 Kepuhi Pl 1280B/2222" to "12B08/2222". None asked for. The untracked photo folder `public/images/listings/fd0b1efb.../` was deleted 2026-12-11; `scripts/sync-listings.mjs` downloads it again if that uid is ever applied.
 - "Redirect Notice": the link in Tanner's 12-04 email was itself a google.com/url wrapper, so her iPhone showed Google's notice. The live page loads (200, checked 12-05). No site change.
 
 Waiting on Dayna
