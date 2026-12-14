@@ -18,7 +18,7 @@ import { SITE } from "@/lib/site";
 
 export const metadata: Metadata = {
   description:
-    "Molokaʻi real estate agent and broker Dayna Harris of Kaunakakai. Browse current homes, condos and land for sale, recent sales and buying guides.",
+    "Molokai real estate agent and broker Dayna Harris of Kaunakakai. Browse current homes, condos and land for sale, recent sales and buying guides.",
   alternates: { canonical: "/" },
 };
 

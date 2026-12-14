@@ -47,7 +47,7 @@ export const LANDING_PAGES: LandingPage[] = [
     slug: "molokai-homes-for-sale",
     title: "Molokai Homes for Sale",
     metaDescription:
-      "Single-family homes for sale on the island of Molokaʻi, from in-town cottages to oceanfront estates, listed with broker Dayna E. Harris.",
+      "Single-family homes for sale on the island of Molokai, from in-town cottages to oceanfront estates, listed with broker Dayna E. Harris.",
     eyebrow: "Homes for sale",
     h1: "Molokaʻi Homes for Sale",
     intro:
