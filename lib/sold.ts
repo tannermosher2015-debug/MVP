@@ -41,6 +41,24 @@ export interface SoldListing {
 
 export const SOLD_LISTINGS: SoldListing[] = [
   {
+    // MLS 411117, CLOSED 12/9/2026 at $980,000 (was pending, listed $1,099,000), read off Dayna's
+    // ramaui.com detail page 2026-12-16. List office and buyer office are both Molokai Vacation
+    // Properties, so Buyer & Seller. Photo is the lead shot of the earlier listing.
+    slug: "370-onioni-dr",
+    title: "370 Onioni Dr",
+    city: "Kaunakakai",
+    region: "HI",
+    price: 980000,
+    beds: 4,
+    baths: 3.5,
+    sqft: 3007,
+    type: "Home",
+    represented: "Buyer & Seller",
+    soldDate: "2026-12",
+    image: "/images/sold/370-onioni-dr.jpg",
+    imageAlt: "Sold home at 370 Onioni Dr, Kaunakakai, Molokaʻi",
+  },
+  {
     // MLS 410298, status SOLD, CLOSED 11/16/2026 at $150,000 (list $199,900), read off Dayna's
     // ramaui.com detail page 2026-11-17. Dayna was both list agent and buyer agent. Photo is the
     // lead shot of the earlier listing.
