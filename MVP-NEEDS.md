@@ -102,3 +102,8 @@ Waiting on Dayna
 
 Noticed, not changed
 - Condo detail pages already print "Association Fee Frequency: Monthly" with no amount in the MLS details block (`ListingDetails.tsx`). Left alone; it goes away on its own only if RAM adds the amount.
+
+## 2026-12-16: 370 Onioni Dr closed (Dayna forwarded a realtor.com email, "We Sold this one")
+
+- [x] 370 Onioni Dr is no longer Pending (see 2026-11-06 above). RAM page reads MLS 411117, SOLD, closed 12/9/2026 at $980,000 (listed $1,099,000), read 2026-12-16. Both list and buyer office are Molokai Vacation Properties, so the card says Buyer & Seller. Added to `lib/sold.ts`, dropped from PENDING and both generated JSON files, commit bdc2f2d, live-checked.
+- [ ] Baths: RAM says 3.5, realtor.com says 4. The card uses 3.5.
