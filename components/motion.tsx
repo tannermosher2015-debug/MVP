@@ -45,6 +45,13 @@ const itemVariants: Variants = {
   show: { opacity: 1, y: 0, transition: { duration: 0.7, ease: EASE } },
 };
 
+// Reduced motion still needs hidden -> show: the server HTML ships opacity 0, so with
+// no variants the cards stayed invisible for those visitors (found 2026-12-24).
+const itemFadeVariants: Variants = {
+  hidden: { opacity: 0 },
+  show: itemVariants.show,
+};
+
 /** Stagger container — children animate in sequence. */
 export function Stagger({
   children,
@@ -53,13 +60,12 @@ export function Stagger({
   children: ReactNode;
   className?: string;
 }) {
-  const reduce = useReducedMotion();
   return (
     <m.div
       className={className}
-      variants={reduce ? undefined : containerVariants}
-      initial={reduce ? undefined : "hidden"}
-      whileInView={reduce ? undefined : "show"}
+      variants={containerVariants}
+      initial="hidden"
+      whileInView="show"
       viewport={VIEWPORT}
     >
       {children}
@@ -77,7 +83,7 @@ export function StaggerItem({
 }) {
   const reduce = useReducedMotion();
   return (
-    <m.div className={className} variants={reduce ? undefined : itemVariants}>
+    <m.div className={className} variants={reduce ? itemFadeVariants : itemVariants}>
       {children}
     </m.div>
   );
