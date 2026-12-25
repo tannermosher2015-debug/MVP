@@ -9,7 +9,7 @@ This version has breaking changes — APIs, conventions, and file structure may 
 Real estate website, live at https://www.realestateonmolokai.com.
 
 ## Stack
-**Next.js 16.2.7** (App Router, Turbopack), `next/font` for **Cinzel + Josefin Sans**,
+**Next.js 16.5.3** (App Router, Turbopack), `next/font` for **Cinzel + Josefin Sans**,
 `next/image`. Repo root is `C:\dev\MVP`. Dev server:
 `npm --prefix C:\dev\MVP run dev -- -p 3210` (launch.json config `molokai-dev`).
 `next.config.ts` has `images.qualities: [75, 100]` so `quality={100}` heroes aren't clamped.
