@@ -32,6 +32,9 @@ const OVERRIDES = {
   // baths or sqft, so typeFor calls it Land. RAM's detail says Commercial-For Sale
   // and Dayna's 2026-12-04 listing update says 1628 s/f per tax records.
   b30aa157a06901e951424845ff5f87b2: { type: "Commercial", sqft: 1628 },
+  // 120 Uluanui Rd (MLS 411937): feed publishes no bath count; the MLS copy on
+  // hawaiilife.com says 2.5 (2026-12-26).
+  af6997601816c2e8960e4fc766d35906: { baths: 2.5 },
   // 15 Kawela Way (MLS 410492) carried a { baths: 1 } override from 2026-08-19
   // to 2026-09-02. RAM then rewrote the listing's own remarks to "2-bath" to
   // match its table, and Tanner chose to trust RAM, so the feed's 2 stands.

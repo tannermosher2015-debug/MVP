@@ -5113,5 +5113,114 @@
         ]
       }
     ]
+  },
+  "af6997601816c2e8960e4fc766d35906": {
+    "slug": "120-uluanui-rd-kaunakakai-af6997",
+    "mlsNumber": "411937",
+    "description": "Come home to your own piece of Moloka'i paradise. This rare Kawela Plantation home takes in sweeping views of Maui, Lana'i, and west Moloka'i from the great room and expansive lanai. Start your morning with sunrise to the east and end the day watching the sunset to the west. The 2,024 sq. ft. home features an open great room with hardwood floors in the living area and a kitchen with updated granite countertops, generous prep space, and abundant cabinetry. Two primary suites sit at opposite ends of the home, each with a private bathroom. The 1,656 sq. ft. lanai has room to host a crowd or pull up a chair and enjoy the cooling trade winds. In winter, watch for humpback whales breaching in the channel below. Automatic roll-down metal hurricane shutters cover the sliding glass doors and windows, offering added protection during severe weather and an extra layer of security when you're away. A concrete driveway leads to a studio workshop with a full bathroom, a finished bonus room ideal for a home office, and a single car garage with two covered carports. The relatively level driveway makes it easy to maneuver a boat or trailer. An unfinished daylight basement offers additional storage and space for future improvements, subject to applicable approvals. About five miles east of Kaunakakai, Kawela Plantation offers an association-owned water system, a private oceanfront park, and approximately 5,500 acres of common land for hiking, exploring, and hunting under association rules. The agricultural setting offers room for a garden, orchard, or small farm, with the conveniences of town a short drive away.",
+    "groups": [
+      {
+        "title": "Interior Details",
+        "fields": [
+          [
+            "Building Area Total",
+            "2024"
+          ]
+        ]
+      },
+      {
+        "title": "Utilities",
+        "fields": [
+          [
+            "Water Source",
+            "Private"
+          ]
+        ]
+      },
+      {
+        "title": "Exterior Details",
+        "fields": [
+          [
+            "Garage Spaces",
+            "1"
+          ],
+          [
+            "Lot Size Acres",
+            "2.00"
+          ],
+          [
+            "Lot Size Square Feet",
+            "87120"
+          ],
+          [
+            "View",
+            "Mountain/Ocean"
+          ],
+          [
+            "Waterfront",
+            "No"
+          ]
+        ]
+      },
+      {
+        "title": "Community Information",
+        "fields": [
+          [
+            "Area",
+            "Molokai"
+          ],
+          [
+            "Association Fee",
+            "1015.71"
+          ],
+          [
+            "Association Fee Frequency",
+            "Quarterly"
+          ],
+          [
+            "Parcel Number",
+            "2540150100000"
+          ],
+          [
+            "Zoning",
+            "Agricultural"
+          ]
+        ]
+      },
+      {
+        "title": "Other Property Information",
+        "fields": [
+          [
+            "Bathroom Total Count",
+            "2.5"
+          ],
+          [
+            "Tenure",
+            "Fee Simple"
+          ],
+          [
+            "Tax Annual Amount",
+            "1017.96"
+          ],
+          [
+            "Year Built",
+            "1991"
+          ]
+        ]
+      },
+      {
+        "title": "Listing Office",
+        "fields": [
+          [
+            "List Office Name",
+            "Molokai Vacation Properties"
+          ],
+          [
+            "List Office Phone Number",
+            "Cell: 808-658-1717"
+          ]
+        ]
+      }
+    ]
   }
 }
