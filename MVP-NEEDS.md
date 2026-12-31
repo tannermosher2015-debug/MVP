@@ -107,3 +107,10 @@ Noticed, not changed
 
 - [x] 370 Onioni Dr is no longer Pending (see 2026-11-06 above). RAM page reads MLS 411117, SOLD, closed 12/9/2026 at $980,000 (listed $1,099,000), read 2026-12-16. Both list and buyer office are Molokai Vacation Properties, so the card says Buyer & Seller. Added to `lib/sold.ts`, dropped from PENDING and both generated JSON files, commit bdc2f2d, live-checked.
 - [ ] Baths: RAM says 3.5, realtor.com says 4. The card uses 3.5.
+
+## 2026-12-31: four December closings (Dayna by text)
+
+- [x] 11 Kamakana Pl ($449,000, 12/24), 499 Kaana St ($65,000, 12/21), 7489 Kamehameha V Hwy
+  ($462,000, 12/18) and 1717 Okana St ($165,000, 12/11, buyer side) added to `lib/sold.ts`, all read
+  as SOLD on RAM 2026-12-31. Kaana and 7489 taken out of Pending. Her text said "4789 Kamehameha V
+  Hwy"; RAM shows no such sale, so it was read as 7489.

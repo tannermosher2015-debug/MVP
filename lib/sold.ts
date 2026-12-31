@@ -41,6 +41,76 @@ export interface SoldListing {
 
 export const SOLD_LISTINGS: SoldListing[] = [
   {
+    // MLS 411966, CLOSED 12/24/2026 at $449,000, read off Dayna's ramaui.com detail page 2026-12-31.
+    // Dayna was both list agent and buyer agent. Never listed on this site. Photo is the MLS lead shot.
+    slug: "11-kamakana-pl",
+    title: "11 Kamakana Pl",
+    city: "Kaunakakai",
+    region: "HI",
+    price: 449000,
+    beds: 3,
+    baths: 2,
+    sqft: 1056,
+    type: "Home",
+    represented: "Buyer & Seller",
+    soldDate: "2026-12",
+    image: "/images/sold/11-kamakana-pl.jpg",
+    imageAlt: "Sold home at 11 Kamakana Pl, Kaunakakai, Molokaʻi",
+  },
+  {
+    // MLS 407347, CLOSED 12/21/2026 at $65,000 (was pending at $67,500), read off Dayna's ramaui.com
+    // detail page 2026-12-31. Dayna was both list agent and buyer agent. Photo is the MLS lead shot.
+    slug: "499-kaana-st",
+    title: "499 Kaana St",
+    city: "Maunaloa",
+    region: "HI",
+    price: 65000,
+    beds: 0,
+    baths: 0,
+    sqft: 0,
+    type: "Land",
+    represented: "Buyer & Seller",
+    soldDate: "2026-12",
+    image: "/images/sold/499-kaana-st.jpg",
+    imageAlt: "Sold vacant land at 499 Kaana St, Maunaloa, Molokaʻi",
+  },
+  {
+    // MLS 411005, CLOSED 12/18/2026 at $462,000 (was pending at $475,000), read off Dayna's ramaui.com
+    // detail page 2026-12-31. Dayna was both list agent and buyer agent. Her text said "4789", but RAM
+    // shows no such sale; this is the match. Photo is the MLS lead shot.
+    slug: "7489-kamehameha-v-hwy",
+    title: "7489 Kamehameha V Hwy",
+    city: "Kaunakakai",
+    region: "HI",
+    price: 462000,
+    beds: 3,
+    baths: 1.5,
+    sqft: 1296,
+    type: "Home",
+    represented: "Buyer & Seller",
+    soldDate: "2026-12",
+    image: "/images/sold/7489-kamehameha-v-hwy.jpg",
+    imageAlt: "Sold home at 7489 Kamehameha V Hwy, Kaunakakai, Molokaʻi",
+  },
+  {
+    // MLS 411134, CLOSED 12/11/2026 at $165,000, read off Dayna's ramaui.com page 2026-12-31. Listed by
+    // Keller Williams Realty Maui; Dayna was the buyer's agent, so the side is Buyer. Photo is the MLS
+    // lead shot (the listing office's photo).
+    slug: "1717-okana-st",
+    title: "1717 Okana St",
+    city: "Kualapuu",
+    region: "HI",
+    price: 165000,
+    beds: 2,
+    baths: 1,
+    sqft: 624,
+    type: "Home",
+    represented: "Buyer",
+    soldDate: "2026-12",
+    image: "/images/sold/1717-okana-st.jpg",
+    imageAlt: "Sold home at 1717 Okana St, Kualapuu, Molokaʻi",
+  },
+  {
     // MLS 411117, CLOSED 12/9/2026 at $980,000 (was pending, listed $1,099,000), read off Dayna's
     // ramaui.com detail page 2026-12-16. List office and buyer office are both Molokai Vacation
     // Properties, so Buyer & Seller. Photo is the lead shot of the earlier listing.
